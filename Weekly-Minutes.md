@@ -26,7 +26,7 @@ Working on this week:
 Blockers:
 * N/A
 
-[Hill Chart Week 1](https://imgur.com/a/QJDNC3o)
+![Hill Chart Week 1](https://i.imgur.com/okkqeJT.png)
 
 ## Week 2 - Nov 8 - 14
 
@@ -46,6 +46,8 @@ Blockers:
 * Midterm preparations
 * Work deadlines 
 
+[Hill Chart Week 2](https://imgur.com/okkqeJT)
+
 ## Week 3 - Nov 15 - 21
 
 Worked on last week:
@@ -60,6 +62,8 @@ Working on this week:
     * Testing API with postman (if time permits)
 * Creating user schema
 * UI changes (if time permits)
+
+[Hill Chart Week 3](https://imgur.com/dRavFGI)
 
 Blockers:
 * Schoolwork + work deadlines
