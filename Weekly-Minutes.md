@@ -26,7 +26,7 @@ Working on this week:
 Blockers:
 * N/A
 
-![Hill Chart Week 1](https://i.imgur.com/okkqeJT.png)
+![Hill Chart Week 1](https://i.imgur.com/XNyMKAs.png)
 
 ## Week 2 - Nov 8 - 14
 
@@ -46,7 +46,7 @@ Blockers:
 * Midterm preparations
 * Work deadlines 
 
-[Hill Chart Week 2](https://imgur.com/okkqeJT)
+![Hill Chart Week 2](https://i.imgur.com/okkqeJT.png)
 
 ## Week 3 - Nov 15 - 21
 
@@ -83,3 +83,5 @@ Working on this week:
 Blockers:
 * Computer npm issues
 * School
+
+![Hill CHart Week 4](https://i.imgur.com/Jn7S3bl.png)
