@@ -1,5 +1,7 @@
 # Weekly Minutes - Deliverable 3
 
+# SCOPE MAP CAN BE FOUND HERE: https://github.com/FaizChishtie/pillpal/wiki/Scope-Map
+
 * Faizaan Chishtie, 300008947
 * Chantal Tseung, 8716320
 * Tolu Olubode, 8696226
