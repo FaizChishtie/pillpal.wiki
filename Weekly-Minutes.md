@@ -26,7 +26,7 @@ Working on this week:
 Blockers:
 * N/A
 
-![Hill Chart](https://imgur.com/XNyMKAs)
+![](https://imgur.com/XNyMKAs)
 
 ## Week 2 - Nov 8 - 14
 
