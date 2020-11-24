@@ -63,7 +63,7 @@ Working on this week:
 * Creating user schema
 * UI changes (if time permits)
 
-[Hill Chart Week 3](https://imgur.com/dRavFGI)
+![Hill Chart Week 3](https://i.imgur.com/dRavFGI.png)
 
 Blockers:
 * Schoolwork + work deadlines
